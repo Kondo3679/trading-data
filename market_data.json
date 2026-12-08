@@ -5,10 +5,10 @@
     "vwap": "N/A",
     "atr": "N/A",
     "rsi": "N/A",
-    "rvol": 3.61,
-    "current_price": "130.83000",
-    "current_volume": 8413366.0,
-    "vwap_calculated": 130.0555,
+    "rvol": 0.55,
+    "current_price": "129.72000",
+    "current_volume": 6601673.0,
+    "vwap_calculated": 130.6905,
     "ema_signal": "N/A",
     "ema_spread": "N/A",
     "vwap_position": "N/A",
@@ -44,22 +44,22 @@
   },
   "_macro": {
     "vix": {
-      "value": "21.67",
-      "date": "2026-12-04"
+      "value": "23.26",
+      "date": "2026-12-07"
     },
     "treasury_10y": {
       "value": "5.01",
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     },
     "fed_funds_rate": {
       "value": "3.89",
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     },
     "vix_regime": "ELEVATED"
   },
   "_meta": {
-    "updated_utc": "2026-12-08T02:50:58.371090+00:00",
-    "updated_et": "2026-12-07 22:50 ET",
+    "updated_utc": "2026-12-08T23:57:51.853117+00:00",
+    "updated_et": "2026-12-08 19:57 ET",
     "source": "Twelve Data + FRED",
     "symbols": [
       "NVDA",
