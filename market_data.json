@@ -5,10 +5,10 @@
     "vwap": "N/A",
     "atr": "N/A",
     "rsi": "N/A",
-    "rvol": 0.24,
-    "current_price": "137.97000",
-    "current_volume": 14318296.0,
-    "vwap_calculated": 137.9253,
+    "rvol": 0.55,
+    "current_price": "138.76",
+    "current_volume": 38580.0,
+    "vwap_calculated": 138.5109,
     "ema_signal": "N/A",
     "ema_spread": "N/A",
     "vwap_position": "N/A",
@@ -17,23 +17,22 @@
   "SPY": {
     "ema9": "N/A",
     "ema20": "N/A",
-    "vwap": "N/A",
-    "atr": "N/A",
-    "rsi": "N/A",
-    "rvol": 6.14,
-    "current_price": "719.090027",
-    "current_volume": 4922354.0,
-    "vwap_calculated": 717.7829,
+    "vwap": "error",
+    "atr": "error",
+    "rsi": "error",
+    "rvol": "N/A",
+    "current_price": "N/A",
+    "vwap_calculated": "N/A",
     "ema_signal": "N/A",
     "ema_spread": "N/A",
     "vwap_position": "N/A",
     "vwap_distance_pct": "N/A"
   },
   "XLK": {
-    "ema9": "N/A",
-    "ema20": "N/A",
-    "vwap": "N/A",
-    "atr": "N/A",
+    "ema9": "error",
+    "ema20": "error",
+    "vwap": "error",
+    "atr": "error",
     "rsi": "error",
     "rvol": "N/A",
     "current_price": "N/A",
@@ -45,8 +44,8 @@
   },
   "_macro": {
     "vix": {
-      "value": "23.77",
-      "date": "2026-12-16"
+      "value": "20.38",
+      "date": "2026-12-17"
     },
     "treasury_10y": {
       "value": "4.9",
@@ -59,8 +58,8 @@
     "vix_regime": "ELEVATED"
   },
   "_meta": {
-    "updated_utc": "2026-12-17T22:23:06.575521+00:00",
-    "updated_et": "2026-12-17 18:23 ET",
+    "updated_utc": "2026-12-18T18:00:28.687583+00:00",
+    "updated_et": "2026-12-18 14:00 ET",
     "source": "Twelve Data + FRED",
     "symbols": [
       "NVDA",
