@@ -5,10 +5,10 @@
     "vwap": "N/A",
     "atr": "N/A",
     "rsi": "N/A",
-    "rvol": 9.48,
-    "current_price": "141.32",
-    "current_volume": 611432.0,
-    "vwap_calculated": 140.315,
+    "rvol": 4.16,
+    "current_price": "141.47501",
+    "current_volume": 7706883.0,
+    "vwap_calculated": 140.9038,
     "ema_signal": "N/A",
     "ema_spread": "N/A",
     "vwap_position": "N/A",
@@ -17,12 +17,13 @@
   "SPY": {
     "ema9": "N/A",
     "ema20": "N/A",
-    "vwap": "error",
-    "atr": "error",
-    "rsi": "error",
-    "rvol": "N/A",
-    "current_price": "N/A",
-    "vwap_calculated": "N/A",
+    "vwap": "N/A",
+    "atr": "N/A",
+    "rsi": "N/A",
+    "rvol": 6.6,
+    "current_price": "731.54999",
+    "current_volume": 3017428.0,
+    "vwap_calculated": 731.1121,
     "ema_signal": "N/A",
     "ema_spread": "N/A",
     "vwap_position": "N/A",
@@ -44,22 +45,22 @@
   },
   "_macro": {
     "vix": {
-      "value": "20.38",
-      "date": "2026-12-17"
+      "value": "17.39",
+      "date": "2026-12-18"
     },
     "treasury_10y": {
-      "value": "4.99",
-      "date": "2026-12-17"
+      "value": "4.98",
+      "date": "2026-12-18"
     },
     "fed_funds_rate": {
       "value": "4.14",
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
-    "vix_regime": "ELEVATED"
+    "vix_regime": "NORMAL"
   },
   "_meta": {
-    "updated_utc": "2026-12-18T21:51:48.633704+00:00",
-    "updated_et": "2026-12-18 17:51 ET",
+    "updated_utc": "2026-12-21T21:33:10.556444+00:00",
+    "updated_et": "2026-12-21 17:33 ET",
     "source": "Twelve Data + FRED",
     "symbols": [
       "NVDA",
